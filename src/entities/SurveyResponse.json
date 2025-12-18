@@ -1,0 +1,22 @@
+{
+  "name": "SurveyResponse",
+  "type": "object",
+  "properties": {
+    "answers": {
+      "type": "object",
+      "description": "User's answers to survey questions"
+    },
+    "score": {
+      "type": "number",
+      "description": "Score out of 100"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "answers",
+    "score"
+  ]
+}
